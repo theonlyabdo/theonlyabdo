@@ -38,8 +38,6 @@ I build backend systems that need to survive real usage, event-driven architectu
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=theonlyabdo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 <img src="https://streak-stats.demolab.com/?user=theonlyabdo&theme=tokyonight&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
 
-
-
 </div>
 
 ---
